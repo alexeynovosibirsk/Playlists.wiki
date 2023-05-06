@@ -1,4 +1,4 @@
-```private Publishing publishing; \\ iface 
+``private Publishing publishing; \\ iface 
 private Information information; \\testing class
 
 @BeforeEach
@@ -12,5 +12,5 @@ void sendInfoForPublishing() {
  Man man = new Man();
  doNothing().when(publishing).publishInformation(man);
  information.sendInfoForPublishing(man);
- verify(publishing, times(1)).publishInformation(man);```
+ verify(publishing, times(1)).publishInformation(man);``
 
