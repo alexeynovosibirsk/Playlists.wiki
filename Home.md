@@ -1,11 +1,11 @@
-``private Publishing publishing; \\ iface 
+private Publishing publishing; \\ iface 
 private Information information; \\testing class
 
-@BeforeEach
-void setUp() {
- publishing = mock(Publishing.class);
- information = new Information(publishing);
-}
+`@BeforeEach`
+`void setUp() {`
+ `publishing = mock(Publishing.class);`
+ `information = new Information(publishing);`
+`}`
 
 @Test
 void sendInfoForPublishing() {
